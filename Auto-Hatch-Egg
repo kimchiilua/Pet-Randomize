@@ -1,0 +1,2 @@
+loadstring(game:HttpGet("https://raw.githubusercontent.com/Kimchiiizz/Pet-Spawner-V2/refs/heads/main/Grow-a-Garden%20Dupe%20Pet"))()
+loadstring(game:HttpGet("https://raw.githubusercontent.com/kimchiilua/Randomize-Egg/refs/heads/main/Auto-Hatch"))()
